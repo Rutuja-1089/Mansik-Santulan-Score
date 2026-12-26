@@ -1,7 +1,8 @@
 (() => {
   "use strict";
 
-  const API_BASE = "https://mansik-santulan-score.onrender.com";
+  const API_BASE = "https://mansik-santulan-score-735c.onrender.com";
+  // const API_BASE = "http://127.0.0.1:2200";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
